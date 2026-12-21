@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Flytech | אתרים, מערכות ואוטומציות לעסקים</title>
+<meta name="claude:search" content="דף נחיתה בעברית של Flytech, עסק שבונה אתרים, מערכות ביטוח, מערכות לניהול בנייה ופרויקטים ואוטומציות. כולל מחשבון הצעת מחיר, מחשבון חיסכון באוטומציה, מדריכים מתקפלים וכפתור וואטסאפ. עיצוב עם רקע מונפש של מטוסים טסים, עננים וגרף עסקי, גלריית פרויקטים, שאלות נפוצות וצ׳אט חכם.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#14172b;--mut:#5b6080;--ac:#5b4bff;--ac2:#00b8a9;--bd:#e3e5f0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0d1a;--card:#151830;--tx:#eef0ff;--mut:#9aa0c7;--ac:#8a7dff;--ac2:#2ee6d0;--bd:#262a4d}}
+:root[data-theme="dark"]{--bg:#0b0d1a;--card:#151830;--tx:#eef0ff;--mut:#9aa0c7;--ac:#8a7dff;--ac2:#2ee6d0;--bd:#262a4d}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Heebo,Arial,sans-serif;line-height:1.7}
+.w{max-width:1050px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--bd);padding-top:env(safe-area-inset-top,0px)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:58px}
+nav b{font-size:20px}nav a{color:var(--mut);text-decoration:none;margin-inline-start:18px;font-size:15px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff!important;padding:12px 26px;border-radius:40px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:600}
+.hero{padding:70px 0 50px;text-align:center;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-40% 10% auto;height:420px;background:radial-gradient(circle,var(--ac) 0,transparent 65%);opacity:.22;filter:blur(30px)}
+.hero>*{position:relative}
+h1{font-size:clamp(32px,6vw,58px);line-height:1.2;margin:10px 0;font-weight:800}
+h1 span{background:linear-gradient(135deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);font-size:19px;max-width:620px;margin:14px auto 26px}
+.tag{display:inline-block;border:1px solid var(--bd);background:var(--card);border-radius:30px;padding:4px 14px;font-size:14px;color:var(--mut)}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.stats div{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:12px 22px}
+.stats b{display:block;font-size:26px;color:var(--ac)}
+section{padding:46px 0}
+h2{font-size:30px;margin:0 0 6px}.sub{color:var(--mut);margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:22px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:var(--ac)}
+.card i{font-style:normal;font-size:32px;display:block}
+.card h3{margin:8px 0 4px}.card p{margin:0;color:var(--mut);font-size:15px}
+.tool{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+label{display:block;font-size:14px;color:var(--mut);margin:12px 0 4px}
+select,input[type=range],input[type=number],input[type=text],textarea{width:100%;padding:10px;border-radius:12px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit}
+input[type=range]{padding:0;accent-color:var(--ac)}
+.chk{display:flex;gap:8px;align-items:center;margin:6px 0;font-size:15px}.chk input{width:auto}
+.res{margin-top:16px;padding:16px;border-radius:16px;background:linear-gradient(135deg,rgba(91,75,255,.14),rgba(0,184,169,.14));text-align:center}
+.res b{font-size:30px;display:block;color:var(--ac)}
+details{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}details p,details li{color:var(--mut);font-size:15px}
+.steps{counter-reset:s}.steps .card:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ac);color:#fff;font-weight:800;margin-bottom:6px}
+footer{text-align:center;color:var(--mut);padding:30px 0 40px;border-top:1px solid var(--bd);font-size:14px}
+.sky{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:radial-gradient(ellipse at 50% 0,rgba(91,75,255,.18),transparent 60%),linear-gradient(180deg,transparent 55%,rgba(0,184,169,.08))}
+header,section,footer{position:relative;z-index:1}
+.jet{position:absolute;left:-320px;display:flex;align-items:center;direction:ltr;color:var(--ac2);animation:fly linear infinite}
+.jet .tr{width:var(--t,180px);height:2px;background:linear-gradient(90deg,transparent,currentColor);border-radius:2px}
+.cl{position:absolute;left:-300px;width:260px;height:70px;border-radius:50%;background:radial-gradient(ellipse,var(--ac) 0,transparent 70%);opacity:.12;filter:blur(14px);animation:fly linear infinite}
+@keyframes fly{to{transform:translateX(calc(100vw + 700px))}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes rise{from{transform:scaleY(.2)}to{transform:scaleY(1)}}
+.sky svg.ch rect{transform-box:fill-box;transform-origin:bottom;animation:rise 3s ease-in-out infinite alternate}
+@media(prefers-reduced-motion:reduce){.jet,.cl,.sky rect,.sky polyline{animation:none!important}}
+.card,details{backdrop-filter:blur(6px)}
+.chat{position:fixed;inset-inline-start:16px;bottom:calc(70px + env(safe-area-inset-bottom,0px));width:min(330px,calc(100vw - 32px));z-index:9;background:var(--card);border:1px solid var(--bd);border-radius:20px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.chat[hidden]{display:none}
+.chat h4{margin:0;padding:12px 16px;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff}
+#cm{padding:12px;height:200px;overflow:auto;font-size:14px}
+#cm div{margin:6px 0;padding:8px 12px;border-radius:14px;max-width:85%}
+#cm .b{background:var(--bg)}#cm .u{background:var(--ac);color:#fff;margin-inline-start:auto}
+.q{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 12px}
+.q button{border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:20px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.pj .card i{font-size:40px}.pj small{color:var(--ac2)}
+</style>
+</head>
+<body>
+<div class="sky" id="sky"><svg class="ch" viewBox="0 0 1000 220" preserveAspectRatio="none" style="position:absolute;bottom:0;left:0;width:100%;height:32%;opacity:.28"><g fill="var(--ac)" opacity=".5"><rect x="60" y="150" width="40" height="70"/><rect x="200" y="120" width="40" height="100" style="animation-delay:.4s"/><rect x="340" y="135" width="40" height="85" style="animation-delay:.8s"/><rect x="480" y="90" width="40" height="130" style="animation-delay:1.2s"/><rect x="620" y="100" width="40" height="120" style="animation-delay:1.6s"/><rect x="760" y="60" width="40" height="160" style="animation-delay:2s"/><rect x="900" y="40" width="40" height="180" style="animation-delay:2.4s"/></g><polyline points="0,190 120,160 240,170 360,120 480,135 600,80 720,100 840,50 1000,20" fill="none" stroke="var(--ac2)" stroke-width="3" stroke-dasharray="1400" stroke-dashoffset="1400" style="animation:draw 6s ease-in-out infinite alternate"/></svg></div>
+<nav><div class="w"><b>✈️ Fly<span style="color:var(--ac)">tech</span></b><div><a href="#services">שירותים</a><a href="#tools">כלים</a><a href="#projects">פרויקטים</a><a href="#faq">שאלות</a><a href="#contact">צור קשר</a></div></div></nav>
+
+<header class="hero"><div class="w">
+<span class="tag">✈️ Flytech · אתרים · מערכות · אוטומציות</span>
+<h1>בונים לעסק שלך <span>מערכות חכמות</span> שעובדות בשבילך</h1>
+<p>מאתר שמביא לקוחות ועד מערכת ביטוח, מערכת לניהול פרויקטי בנייה ואוטומציות שחוסכות שעות עבודה כל שבוע.</p>
+<a class="btn" href="#contact">בואו נדבר על הפרויקט</a> <a href="#tools" style="color:var(--ac);margin-inline-start:14px;text-decoration:none;font-weight:600">נסו את הכלים ←</a>
+<div class="stats"><div><b id="n1">0</b>פרויקטים</div><div><b id="n2">0</b>אוטומציות פעילות</div><div><b id="n3">0</b>שעות נחסכו</div></div>
+</div></header>
+
+<section id="services"><div class="w">
+<h2>מה אני בונה</h2><p class="sub">כל פתרון נבנה בהתאמה אישית לעסק, בלי תבניות גנריות.</p>
+<div class="grid">
+<div class="card"><i>🌐</i><h3>אתרים ודפי נחיתה</h3><p>מהירים, מרהיבים, מותאמים למובייל וממירים גולשים ללקוחות.</p></div>
+<div class="card"><i>🛡️</i><h3>מערכות ביטוח</h3><p>ניהול פוליסות, לקוחות, חידושים ותזכורות אוטומטיות לסוכנים.</p></div>
+<div class="card"><i>🏗️</i><h3>מערכות לבנייה</h3><p>ניהול פרויקטים, קבלנים, הצעות מחיר, התקדמות ותשלומים.</p></div>
+<div class="card"><i>🤖</i><h3>אוטומציות</h3><p>וואטסאפ, טלגרם, מיילים ודוחות שרצים לבד, 24/7.</p></div>
+<div class="card"><i>📱</i><h3>אפליקציות ווב</h3><p>מערכות ניהול, מלאי, משלוחים ועוד, ישירות מהדפדפן.</p></div>
+<div class="card"><i>🔌</i><h3>חיבורים ואינטגרציות</h3><p>חיבור בין מערכות קיימות, בסיסי נתונים ו-API.</p></div>
+</div></div></section>
+
+<section id="tools"><div class="w">
+<h2>כלים חכמים לנסות עכשיו</h2><p class="sub">קבלו הערכה מהירה, בלי התחייבות.</p>
+<div class="tool">
+<div class="card"><h3>🧮 מחשבון הערכת מחיר</h3>
+<label>סוג הפרויקט</label>
+<select id="type"><option value="2500">דף נחיתה</option><option value="6000">אתר תדמית</option><option value="12000">מערכת ניהול (ביטוח / בנייה)</option><option value="4000">אוטומציה / בוט</option></select>
+<label>מורכבות: <span id="cx">בינונית</span></label>
+<input type="range" id="cmp" min="1" max="3" value="2">
+<div class="chk"><input type="checkbox" id="e1" value="1500"><span>ממשק ניהול ללקוח</span></div>
+<div class="chk"><input type="checkbox" id="e2" value="1200"><span>חיבור לוואטסאפ / מייל</span></div>
+<div class="chk"><input type="checkbox" id="e3" value="1800"><span>התחברות משתמשים והרשאות</span></div>
+<div class="res">טווח מחיר משוער<b id="price">—</b><small>הצעה סופית אחרי שיחת אפיון</small></div>
+</div>
+<div class="card"><h3>⏱️ כמה אוטומציה תחסוך לך?</h3>
+<label>שעות עבודה ידנית בשבוע שאפשר להפוך לאוטומטיות</label>
+<input type="number" id="hrs" value="8" min="0">
+<label>עלות שעה (₪)</label>
+<input type="number" id="rate" value="80" min="0">
+<div class="res">חיסכון שנתי משוער<b id="sav">—</b><small id="sav2"></small></div>
+</div>
+</div></div></section>
+
+<section id="guides"><div class="w">
+<h2>מדריכים קצרים</h2><p class="sub">ידע פרקטי לפני שמתחילים פרויקט.</p>
+<details><summary>איך יודעים אם העסק צריך מערכת ולא רק אתר?</summary><p>אם אתם עונים לאותן שאלות שוב ושוב, מעתיקים נתונים בין קבצי אקסל, או מפספסים חידושים ותשלומים, הגיע הזמן למערכת. אתר מציג את העסק, מערכת מנהלת אותו.</p></details>
+<details><summary>5 דברים שמערכת ביטוח טובה חייבת לכלול</summary><ol><li>כרטיס לקוח מרוכז עם כל הפוליסות.</li><li>תזכורות אוטומטיות לחידוש.</li><li>מעקב לידים ומכירות.</li><li>ארכיון מסמכים מסודר.</li><li>דוחות עמלות והכנסות.</li></ol></details>
+<details><summary>מה לבדוק לפני שבונים מערכת לניהול בנייה</summary><p>מי המשתמשים (מנהל, קבלן, לקוח), אילו נתונים מתעדכנים מהשטח, איך מחשבים התקדמות ותשלומים, והאם צריך עבודה גם מהטלפון בלי קליטה טובה.</p></details>
+<details><summary>איפה כדאי להתחיל באוטומציה?</summary><p>התחילו במשימה החוזרת הכי מעצבנת: הודעות תזכורת, איסוף לידים מטפסים, או דוח שבועי. משימה אחת שעובדת טוב שווה יותר מעשר שחצי עובדות.</p></details>
+<details><summary>מה נחשב אתר טוב ב-2026?</summary><p>נטען מתחת לשלוש שניות, נראה מצוין בטלפון, ברור תוך חמש שניות מה העסק מציע, ויש בו כפתור פעולה אחד בולט.</p></details>
+</div></section>
+
+<section><div class="w">
+<h2>איך זה עובד</h2><p class="sub">תהליך פשוט, שקוף וקצר.</p>
+<div class="grid steps">
+<div class="card"><h3>שיחת אפיון</h3><p>מבינים את העסק והצורך.</p></div>
+<div class="card"><h3>הצעה ותכנון</h3><p>מחיר, לוח זמנים ושרטוט.</p></div>
+<div class="card"><h3>בנייה ובדיקות</h3><p>רואים התקדמות לאורך הדרך.</p></div>
+<div class="card"><h3>השקה ותמיכה</h3><p>עולים לאוויר ונשארים איתכם.</p></div>
+</div></div></section>
+
+<section id="projects"><div class="w">
+<h2>פרויקטים נבחרים</h2><p class="sub">מערכות אמיתיות לעולמות של תעופה, לוגיסטיקה ועסקים.</p>
+<div class="grid pj">
+<div class="card"><i>🛫</i><h3>ניהול סבב טיסה</h3><p>אפליקציה לפיקוח רחבה: מעקב משימות, זמנים וצוותים בזמן אמת.</p><small>תעופה · ווב</small></div>
+<div class="card"><i>📦</i><h3>ניהול משלוחים</h3><p>מערכת למשרד ולשליח: הזמנות, סטטוסים ודוחות בעברית.</p><small>לוגיסטיקה · Firebase</small></div>
+<div class="card"><i>🏷️</i><h3>ניהול מלאי ומכירות</h3><p>אצוות, תאריכי תפוגה, סטים ותובנות לעסק ולמפעל.</p><small>מסחר · מערכת ניהול</small></div>
+<div class="card"><i>🤖</i><h3>בוט טלגרם לדילים</h3><p>הופך קישור מוצר לקישור שותפים ומפרסם אוטומטית.</p><small>אוטומציה · טלגרם</small></div>
+</div></div></section>
+
+<section><div class="w">
+<h2>למה Flytech</h2>
+<div class="grid">
+<div class="card"><i>🛬</i><h3>נחיתה רכה</h3><p>מערכת שעולה לאוויר בלי כאבי ראש, עם הדרכה.</p></div>
+<div class="card"><i>⚙️</i><h3>הבנה תפעולית</h3><p>מגיע מעולם התעופה, שבו כל דקה ופרט קריטיים.</p></div>
+<div class="card"><i>🗣️</i><h3>שירות אישי</h3><p>מדברים ישירות עם מי שבונה, בלי מתווכים.</p></div>
+<div class="card"><i>📈</i><h3>תוצאות עסקיות</h3><p>כל פיצ׳ר נבנה כדי לחסוך זמן או להרוויח כסף.</p></div>
+</div></div></section>
+
+<section id="faq"><div class="w">
+<h2>שאלות נפוצות</h2><p class="sub">הכול לפני ההמראה.</p>
+<details><summary>כמה זמן לוקח לבנות פרויקט?</summary><p>דף נחיתה בימים בודדים, אתר או אוטומציה בשבוע עד שלושה, ומערכת ניהול מלאה כמה שבועות, לפי המורכבות.</p></details>
+<details><summary>האם אפשר לשנות ולהוסיף אחרי ההשקה?</summary><p>בהחלט. המערכות נבנות בצורה שמאפשרת להרחיב אותן, ויש תמיכה שוטפת.</p></details>
+<details><summary>האם המערכת תעבוד מהטלפון?</summary><p>כן, כל מה שנבנה מותאם למובייל ועובד מכל דפדפן.</p></details>
+<details><summary>איך מתחילים?</summary><p>שולחים הודעה בוואטסאפ, מתאמים שיחת אפיון קצרה ומקבלים הצעה.</p></details>
+</div></section>
+
+<button id="cb" class="btn" style="position:fixed;inset-inline-start:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9">💬 צ׳אט חכם</button>
+<div class="chat" id="cp" hidden><h4>✈️ עוזר Flytech</h4><div id="cm"><div class="b">שלום! אני כאן לענות על שאלות. במה אפשר לעזור?</div></div><div class="q"><button>שירותים</button><button>מחיר</button><button>זמן הקמה</button><button>דברו איתי</button></div></div>
+
+<section id="contact"><div class="w"><div class="card" style="max-width:560px;margin:auto">
+<h2>נעים להכיר</h2><p class="sub">ספרו לי בקצרה על הפרויקט ואחזור אליכם.</p>
+<label>שם</label><input type="text" id="nm">
+<label>מה צריך לבנות?</label><textarea id="msg" rows="3"></textarea>
+<p style="margin:16px 0 0"><button class="btn" id="send" style="width:100%">שליחה בוואטסאפ</button></p>
+</div></div></section>
+
+<footer>© 2026 Flytech ✈️ אתרים, מערכות ואוטומציות</footer>
+
+<script>
+var PHONE="972500000000";
+function fmt(n){return n.toLocaleString("he-IL")+" ₪"}
+function count(id,to){var e=document.getElementById(id),i=0,s=Math.max(1,Math.round(to/40));var t=setInterval(function(){i+=s;if(i>=to){i=to;clearInterval(t)}e.textContent=i.toLocaleString("he-IL")+"+"},30)}
+count("n1",30);count("n2",45);count("n3",2000);
+var L=["פשוטה","בינונית","גבוהה"],M=[.8,1,1.5];
+function calc(){
+ var b=+document.getElementById("type").value,c=+document.getElementById("cmp").value,x=0;
+ ["e1","e2","e3"].forEach(function(i){var e=document.getElementById(i);if(e.checked)x+=+e.value});
+ var m=(b*M[c-1])+x;
+ document.getElementById("cx").textContent=L[c-1];
+ document.getElementById("price").textContent=fmt(Math.round(m*.9/100)*100)+" – "+fmt(Math.round(m*1.15/100)*100);
+ var h=+document.getElementById("hrs").value||0,r=+document.getElementById("rate").value||0,y=h*r*48;
+ document.getElementById("sav").textContent=fmt(y);
+ document.getElementById("sav2").textContent="כ-"+Math.round(h*48)+" שעות בשנה";
+}
+document.querySelectorAll("select,input").forEach(function(e){e.addEventListener("input",calc)});calc();
+(function(){var s=document.getElementById("sky"),H="";
+for(var i=0;i<7;i++){var z=20+Math.round(Math.random()*26),t=6+i*13;
+ H='<span class="tr" style="--t:'+(z*5)+'px"></span><svg width="'+z+'" height="'+z+'" viewBox="0 0 24 24" fill="currentColor" style="transform:rotate(90deg)"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>';
+ var j=document.createElement("div");j.className="jet";j.innerHTML=H;
+ j.style.cssText="top:"+t+"%;opacity:"+(z/60+.15)+";animation-duration:"+(16+z)+"s;animation-delay:-"+Math.round(Math.random()*40)+"s";s.appendChild(j);
+ var c=document.createElement("div");c.className="cl";c.style.cssText="top:"+(t+5)+"%;animation-duration:"+(50+i*9)+"s;animation-delay:-"+Math.round(Math.random()*60)+"s";s.appendChild(c)}})();
+var KB=[["מחיר|עלות|כמה עולה","המחיר תלוי בסוג הפרויקט והמורכבות. נסו את מחשבון ההערכה למעלה, והצעה סופית תגיע אחרי שיחת אפיון."],["זמן|כמה זמן|מתי","דף נחיתה לוקח ימים בודדים, אתר או אוטומציה שבוע עד שלושה, ומערכת ניהול כמה שבועות."],["ביטוח","אני בונה מערכות ביטוח: כרטיס לקוח, פוליסות, תזכורות חידוש, לידים ודוחות עמלות."],["בנייה|בניה|קבלן","מערכות לבנייה כוללות ניהול פרויקטים, קבלנים, הצעות מחיר, התקדמות ותשלומים."],["אוטומציה|בוט|וואטסאפ|טלגרם","אוטומציות שרצות לבד: הודעות, איסוף לידים, דוחות ובוטים לוואטסאפ וטלגרם."],["אתר|דף נחיתה","אתרים ודפי נחיתה מהירים, מותאמים לנייד ובנויים להביא לקוחות."],["שירות","אתרים, מערכות ביטוח, מערכות לבנייה, אוטומציות, אפליקציות ווב ואינטגרציות."]];
+function say(t,c){var d=document.createElement("div");d.className=c;d.textContent=t;var m=document.getElementById("cm");m.appendChild(d);m.scrollTop=m.scrollHeight}
+document.getElementById("cb").onclick=function(){var p=document.getElementById("cp");p.hidden=!p.hidden};
+document.querySelectorAll(".q button").forEach(function(b){b.onclick=function(){var q=b.textContent;say(q,"u");if(q==="דברו איתי"){say("בשמחה! מעבירים אותך לוואטסאפ.","b");window.open("https://wa.me/"+PHONE,"_blank");return}var a="אשמח לעזור. כתבו לי בוואטסאפ ונדבר.";KB.forEach(function(k){if(new RegExp(k[0]).test(q))a=k[1]});say(a,"b")}});
+document.getElementById("send").onclick=function(){
+ var t="שלום, אני "+document.getElementById("nm").value+". "+document.getElementById("msg").value;
+ window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(t),"_blank");
+};
+</script>
+</body>
+</html>
